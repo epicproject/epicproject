@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-<a href="https://play.google.com/store/apps/developer?id=Epic+Project"><b>Google Play</b></a> &nbsp;·&nbsp; <a href="https://epicproject.github.io"><b>Website</b></a> &nbsp;·&nbsp; <a href="https://epicproject.github.io/facet-island/"><b>Play Facet Island</b></a>
+<a href="https://play.google.com/store/apps/developer?id=Epic+Project"><b>Google Play</b></a> &nbsp;·&nbsp; <a href="https://epicproject.github.io"><b>Website</b></a> &nbsp;·&nbsp; <a href="https://epicproject.github.io/facet-island/"><b>Play Facet Island</b></a> &nbsp;·&nbsp; <a href="mailto:av.n@aol.com"><b>av.n@aol.com</b></a>
 </p>
 
 ## Start with these
@@ -42,3 +42,7 @@
 <tr><td><b>3D games</b></td><td>JavaScript, Three.js and WebGL</td></tr>
 <tr><td><b>Read the code</b></td><td><a href="https://github.com/epicproject/facet-island">Facet Island</a>, the whole game in one public repository</td></tr>
 </table>
+
+## Contact
+
+Questions, bug reports and ideas: **[av.n@aol.com](mailto:av.n@aol.com)**
